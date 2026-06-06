@@ -11,8 +11,14 @@ body {
     background-color: #1C0009;
 }
 
-.border-a {
-    border: 2px, solid, #1C0009;
+#tooltip {
+    position: absolute;
+    display: none;
+    background: azure;
+    border: 1px solid #ccc;
+    padding: 8px;
+    max-width: 250px;
+    font-family: Cambria, 'Times new Roman';
 }
 
 #layout {
@@ -96,4 +102,34 @@ body {
 }
 .subtext {
     font-weight: bold;
+}
+
+#branch-title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 0 20px;
+}
+#branch-title h1 {
+    display: inline;
+    color: #f0ffff;
+    padding: 0 10px;
+    border-right: 5px double hsl(340, 47%, 57%);
+    border-bottom: 5px double hsl(340, 47%, 57%);
+    font-size: 34px;
+    cursor:help ;
+}
+
+.material {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.material p {
+    color: azure;
+    margin: 20px;
+    text-align: justify;
+}
+
+#center {
+    position: relative;
+    top: 55px;
+    width: 60%;
+    margin: 0 auto;
 }

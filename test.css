@@ -1,0 +1,11 @@
+#tooltip {
+    position: absolute;
+    display: none;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 8px;
+    max-width: 250px;
+}
+span {
+    cursor: help;
+}
